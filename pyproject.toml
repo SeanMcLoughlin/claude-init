@@ -1,0 +1,10 @@
+[project]
+name = "claude-init"
+version = "0.1.0"
+description = "Initialize a .claude/settings.json file with the Claude Code schema"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+claude-init = "main:main"
